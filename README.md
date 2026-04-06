@@ -2,6 +2,7 @@
 #include <stdio.h>
 int main(){
 int a[10][10],i,j,rows,cols;
+printf("25331a05d8\n");
 printf("enter rows and cols:");
 scanf("%d%d",&rows,&cols);
 printf("enter matrix elements:");
